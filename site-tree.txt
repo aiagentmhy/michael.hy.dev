@@ -1,0 +1,6 @@
+D:\Project\Ai-workspace\michael.hy.dev\
+├── index.html
+├── robots.txt
+├── sitemap.xml
+└── privacy\
+    └── index.html

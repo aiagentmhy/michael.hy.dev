@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Black Myth LLC — Focused Android &amp; Productivity Software</title>
+  <meta name="description" content="Black Myth LLC builds lightweight, privacy-first utility and productivity applications for Android and modern workflows. No ads, no tracking." />
+  <link rel="canonical" href="https://michael.hy.dev/" />
+
+  <!-- Structured Data for AEO & Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Black Myth LLC",
+    "url": "https://michael.hy.dev",
+    "email": "support@michael.hy.dev",
+    "description": "Independent software studio building privacy-first utility and productivity applications for Android."
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #3b82f6;
+        --accent-hover: #60a5fa;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      margin-left: 20px;
+    }
+    nav a:hover { color: var(--accent); }
+    .hero {
+      padding: 56px 0 40px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 2.2rem;
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 640px;
+      margin-bottom: 28px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 12px 22px;
+      border-radius: 8px;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .section {
+      padding: 36px 0;
+      border-top: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 1.35rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .faq-item {
+      margin-bottom: 20px;
+    }
+    .faq-item h3 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+    .faq-item p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--muted);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Black Myth LLC</div>
+      <nav>
+        <a href="#products">Apps</a>
+        <a href="#faq">FAQ</a>
+        <a href="/privacy">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="badge">Privacy-First Software Studio</span>
+        <h1>Lightweight, focused tools built for everyday productivity.</h1>
+        <p>
+          Black Myth LLC develops fast, reliable Android applications designed to solve specific workflow problems without subscriptions, advertisements, or user tracking.
+        </p>
+        <a class="btn" href="#products">Explore Applications</a>
+      </section>
+
+      <section id="products" class="section">
+        <h2>Applications</h2>
+        <div class="card">
+          <h3>Android Utility Suite (Google Play — Coming Soon)</h3>
+          <p>
+            Purpose-built mobile productivity tools engineered for offline reliability, zero data collection, and distraction-free execution.
+          </p>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+          <h3>Who develops and maintains these applications?</h3>
+          <p>
+            All applications listed on this domain are developed, published, and supported by Black Myth LLC, a U.S.-registered software development company.
+          </p>
+        </div>
+        <div class="faq-item">
+          <h3>Do your apps collect personal data or display ads?</h3>
+          <p>
+            No. Our applications operate without third-party advertising SDKs, behavioral analytics, or personal data collection. Full details are available in our <a href="/privacy">Privacy Policy</a>.
+          </p>
+        </div>
+        <div class="faq-item">
+          <h3>How can I contact developer support?</h3>
+          <p>
+            For technical support, bug reports, or business inquiries, email <a href="mailto:support@michael.hy.dev">support@michael.hy.dev</a>.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>&copy; 2026 Black Myth LLC. All rights reserved.</div>
+      <div>
+        <a href="/privacy">Privacy Policy</a> &middot;
+        <a href="mailto:support@michael.hy.dev">support@michael.hy.dev</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
